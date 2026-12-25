@@ -1,4 +1,4 @@
-# wavefront
+# wavefront-publications
 
 Shared root namespace for Wavefront documents.
 
@@ -8,8 +8,8 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 
 ## Install
 
-- `.package(url: "https://github.com/rule-codes/wavefront", branch: "main")`
-- `.product(name: "Wavefront", package: "wavefront")`
+- `.package(url: "https://github.com/rule-codes/wavefront-publications", branch: "main")`
+- `.product(name: "Wavefront", package: "wavefront-publications")`
 
 ## Products
 
