@@ -1,5 +1,7 @@
 # wavefront-publications
 
+Not affiliated with or endorsed by Wavefront Technologies.
+
 Shared root namespace for Wavefront documents.
 
 Class: standard.
